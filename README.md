@@ -8,9 +8,21 @@
 
 ## 安裝
 
-[<img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/CatTimothy/OpenSetting)
+[<img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22cc.cattimothy.opensetting%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FCatTimothy%2FOpenSetting%22%2C%22author%22%3A%22CatTimothy%22%2C%22name%22%3A%22OpenSetting%22%2C%22additionalSettings%22%3A%22%7B%5C%22allowedSigningCertHashes%5C%22%3A%5C%2283%3A28%3A4E%3A85%3AE6%3AEB%3AEC%3AF1%3A34%3A01%3A51%3A08%3A1C%3AE0%3A61%3ACD%3AF1%3A0B%3ADB%3ADD%3A6A%3A4F%3ABA%3AB3%3AFB%3A91%3AEC%3A6C%3AC8%3A2E%3A62%3A9C%5C%22%7D%22%7D)
 
 或從 [GitHub Releases](https://github.com/CatTimothy/OpenSetting/releases/latest) 下載 APK。
+
+正式版 APK 的簽章憑證 SHA-256：
+
+```text
+83:28:4E:85:E6:EB:EC:F1:34:01:51:08:1C:E0:61:CD:F1:0B:DB:DD:6A:4F:BA:B3:FB:91:EC:6C:C8:2E:62:9C
+```
+
+上面的 Obtainium 連結已帶入這個雜湊，簽章不符的 APK 會被擋下。手動下載時可以自行核對：
+
+```sh
+apksigner verify --print-certs OpenSetting-*.apk
+```
 
 ## 建置
 
