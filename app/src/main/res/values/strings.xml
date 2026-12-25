@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="settings_unavailable" tools:ignore="MissingTranslation">Unable to open system settings</string>
+</resources>
