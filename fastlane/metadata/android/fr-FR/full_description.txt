@@ -1,0 +1,6 @@
+OpenSetting ne fait qu'une chose : toucher son icône ouvre les paramètres système intégrés à votre appareil Android, puis l'application se ferme d'elle-même.
+
+* Aucune interface, aucune autorisation, aucune publicité, aucun pistage
+* Aucune bibliothèque tierce
+* Fonctionne sur de très anciennes versions d'Android
+* Le nom affiché dans le lanceur est le mot « Paramètres » dans la langue de l'appareil

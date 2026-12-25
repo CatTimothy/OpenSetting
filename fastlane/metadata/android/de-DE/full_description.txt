@@ -1,0 +1,6 @@
+OpenSetting macht genau eine Sache: Ein Tippen auf das Symbol öffnet die vorinstallierten Systemeinstellungen deines Android-Geräts, danach beendet sich die App selbst.
+
+* Keine Oberfläche, keine Berechtigungen, keine Werbung, kein Tracking
+* Keine Bibliotheken von Drittanbietern
+* Läuft auch auf sehr alten Android-Versionen
+* Der Name im Launcher ist das Wort für „Einstellungen“ in deiner Gerätesprache

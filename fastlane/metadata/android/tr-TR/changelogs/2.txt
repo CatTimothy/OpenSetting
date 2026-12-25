@@ -1,0 +1,1 @@
+APK'daki şifrelenmiş bağımlılık bilgisi bloğu kaldırıldı. İşlevsel bir değişiklik yok.

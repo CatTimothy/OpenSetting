@@ -1,0 +1,1 @@
+Đã xóa khối thông tin phần phụ thuộc được mã hóa khỏi APK. Không có thay đổi về chức năng.

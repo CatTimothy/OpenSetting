@@ -1,0 +1,1 @@
+Menghapus blok informasi dependensi terenkripsi dari APK. Tidak ada perubahan fungsi.

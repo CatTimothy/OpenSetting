@@ -1,0 +1,1 @@
+Rimosso dall'APK il blocco cifrato con le informazioni sulle dipendenze. Nessuna modifica funzionale.

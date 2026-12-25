@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_unavailable">Não foi possível abrir as configurações do sistema</string>
+</resources>

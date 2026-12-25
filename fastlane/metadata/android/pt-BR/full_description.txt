@@ -1,0 +1,6 @@
+O OpenSetting faz uma única coisa: tocar no ícone abre as configurações do sistema que vieram com o seu dispositivo Android e, em seguida, o app se fecha sozinho.
+
+* Sem interface, sem permissões, sem anúncios, sem rastreamento
+* Sem bibliotecas de terceiros
+* Funciona em versões muito antigas do Android
+* O nome na tela inicial é a palavra "Configurações" no idioma do dispositivo

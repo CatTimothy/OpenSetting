@@ -1,0 +1,6 @@
+OpenSetting robi tylko jedną rzecz: dotknięcie ikony otwiera wbudowane ustawienia systemowe urządzenia z Androidem, po czym aplikacja sama się zamyka.
+
+* Bez interfejsu, uprawnień, reklam i śledzenia
+* Bez zewnętrznych bibliotek
+* Działa na bardzo starych wersjach Androida
+* Nazwa w launcherze to słowo „Ustawienia” w języku urządzenia

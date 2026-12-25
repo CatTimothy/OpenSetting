@@ -1,0 +1,6 @@
+OpenSetting tek bir iş yapar: simgesine dokunduğunuzda Android cihazınızla gelen sistem ayarlarını açar ve ardından kendini kapatır.
+
+* Arayüz yok, izin yok, reklam yok, izleme yok
+* Üçüncü taraf kitaplık yok
+* Çok eski Android sürümlerinde çalışır
+* Başlatıcıdaki adı, cihazınızın dilinde "Ayarlar" sözcüğüdür

@@ -1,0 +1,1 @@
+Verschlüsselten Block mit Abhängigkeitsinformationen aus der APK entfernt. Keine funktionalen Änderungen.

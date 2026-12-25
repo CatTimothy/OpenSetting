@@ -1,0 +1,6 @@
+OpenSetting hanya melakukan satu hal: mengetuk ikonnya akan membuka setelan sistem bawaan perangkat Android Anda, lalu aplikasi menutup sendiri.
+
+* Tanpa antarmuka, tanpa izin, tanpa iklan, tanpa pelacakan
+* Tanpa pustaka pihak ketiga
+* Berjalan di versi Android yang sangat lama
+* Nama di peluncur adalah kata "Setelan" dalam bahasa perangkat Anda

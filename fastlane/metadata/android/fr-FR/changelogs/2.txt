@@ -1,0 +1,1 @@
+Suppression du bloc chiffré d'informations sur les dépendances dans l'APK. Aucun changement fonctionnel.

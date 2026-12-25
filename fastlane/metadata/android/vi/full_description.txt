@@ -1,0 +1,6 @@
+OpenSetting chỉ làm một việc: chạm vào biểu tượng để mở phần cài đặt hệ thống có sẵn trên thiết bị Android, sau đó ứng dụng tự đóng.
+
+* Không giao diện, không cần quyền, không quảng cáo, không theo dõi
+* Không dùng thư viện bên thứ ba
+* Chạy được trên các phiên bản Android rất cũ
+* Tên trên trình khởi chạy là từ "Cài đặt" theo ngôn ngữ của thiết bị

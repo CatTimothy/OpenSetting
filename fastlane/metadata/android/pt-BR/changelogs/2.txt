@@ -1,0 +1,1 @@
+Removido do APK o bloco criptografado com informações de dependências. Sem mudanças funcionais.
