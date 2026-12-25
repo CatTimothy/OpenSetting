@@ -6,6 +6,12 @@
 - 桌面名稱與系統一致（「設定」／Settings），各語言翻譯取自 AOSP 的 `global_action_settings`
 - `minSdk = 1`，`targetSdk = 36`
 
+## 安裝
+
+[<img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/CatTimothy/OpenSetting)
+
+或從 [GitHub Releases](https://github.com/CatTimothy/OpenSetting/releases/latest) 下載 APK。
+
 ## 建置
 
 需要 JDK 17 以上與 Android SDK 36。

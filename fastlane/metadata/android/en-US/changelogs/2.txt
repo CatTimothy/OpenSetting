@@ -1,0 +1,1 @@
+Removed the encrypted dependency information block from the APK. No functional changes.

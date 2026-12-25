@@ -15,8 +15,8 @@ android {
         // any AndroidX library would raise this considerably.
         minSdk = 1
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.0.1"
 
         // The only vector is used by the API 26+ adaptive icon, so no PNG fallbacks.
         vectorDrawables.generatedDensities()
@@ -40,6 +40,12 @@ android {
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
         }
+    }
+
+    // This block is encrypted with a Google key, so F-Droid cannot inspect it.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
     }
 
     compileOptions {

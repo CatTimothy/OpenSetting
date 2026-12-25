@@ -1,0 +1,6 @@
+OpenSetting does one thing: tapping its icon opens the system settings app that came with your Android device, then it closes itself.
+
+* No user interface, no permissions, no ads, no tracking
+* No third-party libraries
+* Runs on very old Android versions
+* The launcher label is the word for "Settings" in your device language
