@@ -12,18 +12,6 @@
 
 或從 [GitHub Releases](https://github.com/CatTimothy/OpenSetting/releases/latest) 下載 APK。
 
-正式版 APK 的簽章憑證 SHA-256：
-
-```text
-83:28:4E:85:E6:EB:EC:F1:34:01:51:08:1C:E0:61:CD:F1:0B:DB:DD:6A:4F:BA:B3:FB:91:EC:6C:C8:2E:62:9C
-```
-
-上面的 Obtainium 連結已帶入這個雜湊，簽章不符的 APK 會被擋下。手動下載時可以自行核對：
-
-```sh
-apksigner verify --print-certs OpenSetting-*.apk
-```
-
 ## 建置
 
 需要 JDK 17 以上與 Android SDK 36。
